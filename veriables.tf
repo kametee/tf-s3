@@ -1,4 +1,19 @@
+variable "access_key" {
+  type    = string
+}
+
+variable "secret_key" {
+  type    = string
+}
+
+variable "region" {
+  type    = string
+}
+
+variable "s3_endpoint" {
+  type    = string
+}
+
 variable "bucket_name" {
-    type = string
-    default = "tf-test-bucket"
+  type    = string
 }
